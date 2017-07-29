@@ -3,3 +3,7 @@
 | Written on  | C++/libuv  | JavaScript/Node.js | Python/Twisted |
 | Pool compatibility | Any | Only [nodejs-pool](https://github.com/Snipa22/nodejs-pool) | [nodejs-pool](https://github.com/Snipa22/nodejs-pool) and [dwarfpool.com](https://dwarfpool.com) |
 | Miner compatibility | Any with NiceHash support | Any | Any |
+| Performance | Very high | Moderate | Moderate |
+| Reduce worker diff | No | Yes | No |
+| Reduce pool load | Yes | Yes | No |
+| Windows support | Yes | No | Yes |
