@@ -1,1 +1,1 @@
-Welcome to the xmrig-proxy wiki!
+* [Build instructions](https://github.com/xmrig/xmrig/wiki/Build)
