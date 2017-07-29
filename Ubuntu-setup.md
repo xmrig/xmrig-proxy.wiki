@@ -16,3 +16,9 @@ For persistent increase limits you need add to end of `/etc/security/limits.conf
 proxyuser hard nofile 1048576
 proxyuser soft nofile 1048576
 ```
+
+Sometimes, especially in virtual environment need increase also limit in `/proc/sys/fs/file-max`, for example:
+```bash
+echo 800000 > /proc/sys/fs/file-max
+```
+More information https://unix.stackexchange.com/questions/36841/why-is-number-of-open-files-limited-in-linux
