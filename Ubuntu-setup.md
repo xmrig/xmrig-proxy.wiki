@@ -1,0 +1,1 @@
+If you want handle more than **1000 connections**, you need increase limits of open files. It mandatory.
