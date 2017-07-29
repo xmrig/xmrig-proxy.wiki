@@ -1,1 +1,1 @@
-* [Build instructions](https://github.com/xmrig/xmrig/wiki/Build)
+* [Build instructions](https://github.com/xmrig/xmrig-proxy/wiki/Build)
