@@ -1,3 +1,4 @@
+## Limits
 If you want handle more than **1000 connections**, you need increase limits of open files. It mandatory.
 
 View current limit:
@@ -22,3 +23,8 @@ Sometimes, especially in virtual environment need increase also limit in `/proc/
 echo 800000 > /proc/sys/fs/file-max
 ```
 More information https://unix.stackexchange.com/questions/36841/why-is-number-of-open-files-limited-in-linux
+
+## Swap
+Enabling swap is highly recommend to improve system stability on high load.
+
+Good manual https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04
