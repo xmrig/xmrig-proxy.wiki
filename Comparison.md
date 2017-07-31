@@ -7,3 +7,4 @@
 | Reduce worker diff | No | Yes | No |
 | Reduce pool load | Yes | Yes | No |
 | Windows support | Yes | No | Yes |
+| Shares validation | Basic | Full | Basic |
