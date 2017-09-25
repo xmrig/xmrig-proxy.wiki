@@ -57,3 +57,52 @@ If you prefer use command line options instead of config file, you can use optio
     }
 }
 ```
+
+### GET /workers.json endpoint
+Per worker and overall hashrate statistics.
+```json
+{
+    "hashrate": {
+        "total": [
+            0.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ]
+    },
+    "workers": [
+        [
+            "x",
+            "192.168.1.2",
+            1,
+            14,
+            0,
+            0,
+            28000,
+            1506315222361,
+            0.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ]
+    ]
+}
+```
+
+Worker information:
+
+1. Worker name, any string, equal to username used in miner.
+2. Last worker ip address.
+3. Connection count.
+4. Accepted shares count.
+5. Rejected by upstream pool shares count.
+6. Invalid shares (expired, etc), not passed to upstream pool.
+7. Total hashes.
+8. Timestamp of last submitted hash.
+9. 1 minute hashrate.
+10. 10 minutes hashrate.
+11. 1 hour hashrate.
+12. 12 hours hashrate.
+13. 24 hours hashrate.
