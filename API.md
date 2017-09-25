@@ -1,0 +1,1 @@
+In version **2.4.0** added HTTP API. If you build proxy from source, libmicrohttpd dependency added. If you want use API you need choice a port where is internal HTTP server will listen for incoming connections.
