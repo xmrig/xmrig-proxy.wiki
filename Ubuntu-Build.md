@@ -1,6 +1,6 @@
 ## Ubuntu 16.04 Xenial Xerus
 ```
-sudo apt-get install git build-essential cmake libuv1-dev uuid-dev
+sudo apt install git build-essential cmake libuv1-dev uuid-dev libmicrohttpd-dev
 git clone https://github.com/xmrig/xmrig-proxy.git
 cd xmrig-proxy
 mkdir build
