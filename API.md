@@ -18,7 +18,8 @@ If you prefer use command line options instead of config file, you can use optio
     "version": "2.4.0-dev",
     "kind": "proxy",
     "ua": "xmrig-proxy/2.4.0-dev (Windows NT 10.0; Win64; x64) libuv/1.13.1 gcc/7.1.0",
-    "donate": 2,
+    "donate_level": 2,
+    "donated": 0.0,
     "uptime": 274,
     "hashrate": {
         "total": [
@@ -41,6 +42,7 @@ If you prefer use command line options instead of config file, you can use optio
         "avg_time": 30,
         "latency": 86,
         "hashes_total": 18000,
+        "hashes_donate": 0,
         "best": [
             62072,
             16792,
