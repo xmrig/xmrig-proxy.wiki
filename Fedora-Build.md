@@ -5,7 +5,7 @@ git clone https://github.com/xmrig/xmrig-proxy.git
 cd xmrig-proxy
 mkdir build
 cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release -DUV_LIBRARY=/usr/lib64/libuv.a
+cmake .. -DUV_LIBRARY=/usr/lib64/libuv.a
 make
 ```
 
