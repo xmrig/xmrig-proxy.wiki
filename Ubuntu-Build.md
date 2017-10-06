@@ -12,3 +12,4 @@ make
 ## Additional CMake options
 
 * `-DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a` Use static libuv version.
+* `-DWITH_HTTPD=OFF` Build without built in http server and API.
