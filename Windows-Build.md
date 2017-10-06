@@ -44,3 +44,7 @@ cd build
 cmake .. -G "Visual Studio 15 2017 Win64" -DUV_INCLUDE_DIR=c:\<path>\libuv\include -DUV_LIBRARY=c:\<path>\libuv\Release\lib\libuv.lib
 ```
 It will create Visual Studio Solution file **xmrig-proxy.sln**. Don't forget change Debug to Release build.
+
+## Additional CMake options
+
+* `-DWITH_HTTPD=OFF` Build without built in http server and API.
