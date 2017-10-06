@@ -8,3 +8,7 @@ cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release -DUV_LIBRARY=/usr/lib64/libuv.a
 make
 ```
+
+## Additional CMake options
+
+* `-DWITH_HTTPD=OFF` Build without built in http server and API.
