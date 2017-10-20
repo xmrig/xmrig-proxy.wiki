@@ -1,6 +1,6 @@
-XMRig-proxy does not natively support SSL/TLS, but you can put the proxy behind **haproxy**.
+XMRig-proxy does not natively support **SSL/TLS**, but you can put the proxy behind **haproxy**.
 
-Sample haproxy.cfg
+Sample haproxy.cfg. This config gets **A rating** on [ssllabs.com](https://www.ssllabs.com/ssltest/) test.
 ```bash
 global
         log /dev/log    local0
