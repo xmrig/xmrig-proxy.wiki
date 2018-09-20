@@ -2,9 +2,8 @@
 ```
 sudo apt install git build-essential cmake libuv1-dev uuid-dev libmicrohttpd-dev libssl-dev
 git clone https://github.com/xmrig/xmrig-proxy.git
-cd xmrig-proxy
-mkdir build
-cd build
+mkdir xmrig-proxy/build
+cd xmrig-proxy/build
 cmake ..
 make
 ```
