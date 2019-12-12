@@ -1,3 +1,5 @@
+**Latest version of this page https://xmrig.com/docs/proxy/tls**
+
 XMRig-proxy does not natively support **SSL/TLS** for incoming connections, but you can put the proxy behind **haproxy**.
 
 Sample `/etc/haproxy/haproxy.cfg`. This config gets **A rating** on [ssllabs.com](https://www.ssllabs.com/ssltest/) test.
